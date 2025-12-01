@@ -4,15 +4,15 @@ function HeroSection() {
   
   const desktopImages = [
     "https://img.developmentbucket.com/userfiles/media/d_daimond/default/nyasahhome2.png",
-    "https://res.cloudinary.com/derbcuq9f/image/upload/v1764425974/Modern_Home_interior_1_ug3hau.jpg",
-    "https://res.cloudinary.com/derbcuq9f/image/upload/v1764427352/3banne_y43b1x.jpg",
+    "https://res.cloudinary.com/derbcuq9f/image/upload/v1764566208/Modern_Home_interior_2_fkxih6.jpg",
+    "https://res.cloudinary.com/derbcuq9f/image/upload/v1764566366/Modern_Home_interior_3_mbwtii.jpg",
     
   ];
 
   const mobileImages = [
     "https://templates.simplified.co/thumb/249bc92c-f0a4-4164-ae28-3d5b62be0777.jpg",
-    "https://templates.simplified.co/thumb/5e4f6b9a-3b8a-4d2f-bd88-4dcd9ffaf1d2.jpg",
-    "https://templates.simplified.co/thumb/1f8a9e5f-8f69-4f33-90b0-4a5f5de7aee0.jpg",
+    "https://homeessentials.in/cdn/shop/files/Hero_Banner_Mobile_View.png?v=1764077125",
+    "https://img.freepik.com/premium-photo/furniture-sale-instagram-post-social-media-template_776674-1090808.jpg?semt=ais_hybrid&w=740&q=80",
   ];
 
   const [currentIndex, setCurrentIndex] = useState(0);

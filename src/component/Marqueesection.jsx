@@ -2,7 +2,7 @@ import React from 'react';
 
 function Marqueesection() {
   return (
-    <div className="bg-[#6C1A1A] overflow-hidden py-4 relative">
+    <div className="bg-[#2F5A56] overflow-hidden py-4 relative">
       {/* Gradient overlays */}
       <div className="absolute left-0 top-0 bottom-0 w-20 bg-gradient-to-r from-[#6C1A1A] to-transparent z-10"></div>
       <div className="absolute right-0 top-0 bottom-0 w-20 bg-gradient-to-l from-[#6C1A1A] to-transparent z-10"></div>

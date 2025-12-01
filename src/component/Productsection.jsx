@@ -182,16 +182,17 @@ function ProductSection() {
         
         {/* Section Header */}
         <div className="text-center mb-12">
-          <span className="text-[#6B1A1A] font-semibold text-sm uppercase tracking-wider mb-2 block">
+          <span className="text-[#555] font-semibold text-sm uppercase tracking-wider mb-2 block">
             Premium Collection
           </span>
-          <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
-            Curated Home Decor
-          </h2>
+          <h2 className="text-3xl lg:text-4xl font-bold mb-4" style={{ color: "#2F5A56" }}>
+  Curated Home Decor
+</h2>
+
           <p className="text-gray-600 max-w-2xl mx-auto text-base leading-relaxed">
             Discover handpicked pieces that transform your space into a sanctuary of style and comfort
           </p>
-          <div className="w-20 h-1 bg-gradient-to-r from-[#6B1A1A] to-[#8B2A2A] mx-auto mt-6 rounded-full"></div>
+          <div className="w-20 h-1 bg-gradient-to-r from-[#2F5A56] to-[#2F5A56] mx-auto mt-6 rounded-full"></div>
         </div>
 
         {/* Slider Container */}
@@ -234,7 +235,7 @@ function ProductSection() {
                     {/* Top Badges */}
                     <div className="absolute top-3 left-3 flex flex-col gap-2">
                       {/* Discount Badge */}
-                      <div className="bg-[#6B1A1A] text-white px-3 py-1 rounded-full text-xs font-bold shadow-lg">
+                      <div className="bg-[#2F5A56] text-white px-3 py-1 rounded-full text-xs font-bold shadow-lg">
                         {product.discount}% OFF
                       </div>
                       
@@ -289,7 +290,7 @@ function ProductSection() {
                     </div>
 
                     {/* Product Name */}
-                    <h3 className="text-sm sm:text-base font-semibold text-gray-900 mb-2 line-clamp-2 leading-tight group-hover:text-[#6B1A1A] transition-colors duration-300">
+                    <h3 className="text-sm sm:text-base font-semibold text-gray-900 mb-2 line-clamp-2 leading-tight group-hover:text-[#2F5A56] transition-colors duration-300">
                       {product.name}
                     </h3>
 
@@ -336,7 +337,7 @@ function ProductSection() {
                     {/* Price and CTA */}
                     <div className="flex items-center justify-between">
                       <div className="flex flex-col">
-                        <span className="text-lg font-bold text-[#6B1A1A]">
+                        <span className="text-lg font-bold text-[#2F5A56]">
                           ₹{product.price.toLocaleString()}
                         </span>
                         <span className="text-sm text-gray-500 line-through">
@@ -345,7 +346,7 @@ function ProductSection() {
                       </div>
                       
                       {/* Add to Cart Button */}
-                      <button className="bg-[#6B1A1A] text-white p-2.5 rounded-xl font-semibold hover:bg-[#8B2A2A] transition-all duration-300 flex items-center justify-center hover:scale-105 shadow-md hover:shadow-lg">
+                      <button className="bg-[#2F5A56] text-white p-2.5 rounded-xl font-semibold hover:bg-[#8B2A2A] transition-all duration-300 flex items-center justify-center hover:scale-105 shadow-md hover:shadow-lg">
                         <FiShoppingCart size={16} />
                       </button>
                     </div>
@@ -378,7 +379,7 @@ function ProductSection() {
                 onClick={() => setCurrentIndex(index * productsPerPage)}
                 className={`w-2 h-2 rounded-full transition-all duration-300 ${
                   currentIndex === index * productsPerPage
-                    ? 'bg-[#6B1A1A] w-6'
+                    ? 'bg-[#2F5A56] w-6'
                     : 'bg-gray-300 hover:bg-gray-400'
                 }`}
               />
@@ -388,7 +389,7 @@ function ProductSection() {
 
         {/* View All Button */}
         <div className="text-center mt-12">
-          <button className="bg-white border-2 border-[#6B1A1A] text-[#6B1A1A] px-8 py-3 rounded-xl font-semibold hover:bg-[#6B1A1A] hover:text-white transition-all duration-300 hover:scale-105 shadow-sm hover:shadow-md">
+          <button className="bg-white border-2 border-[#2F5A56] text-[#2F5A56] px-8 py-3 rounded-xl font-semibold hover:bg-[#2F5A56] hover:text-white transition-all duration-300 hover:scale-105 shadow-sm hover:shadow-md">
             Explore All Products
           </button>
         </div>

@@ -17,18 +17,18 @@ const categories = [
 
 function CategorySection() {
   return (
-    <div className="w-full bg-[#fef7d9] py-12">
+    <div className="w-full bg-[#f5f9f8] py-12">
       <div className="max-w-[1500px] mx-auto px-4">
      
         {/* Header Section - Fixed Size */}
         <div className="text-center mb-10">
-          <h2 className="text-2xl md:text-3xl font-bold text-[#101828] tracking-wide uppercase mb-3">
+          <h2 className="text-2xl md:text-3xl font-bold text-[#2D5653] tracking-wide uppercase mb-3">
             Shop by Category
           </h2>
-          <p className="text-base text-[#6B1A1A] italic mb-4">
+          <p className="text-base text-[#555] italic mb-4">
             Explore unique styles crafted for your beautiful home
           </p>
-          <div className="w-20 h-1 bg-[#6B1A1A] mx-auto rounded-full"></div>
+          <div className="w-20 h-1 bg-[#2D5653] mx-auto rounded-full"></div>
         </div>
 
         {/* Categories Grid - Fixed Card Size */}
@@ -49,7 +49,7 @@ function CategorySection() {
               </div>
 
               {/* Category Name - Fixed Text Size */}
-              <p className="mt-3 text-center text-xs md:text-sm font-semibold text-[#6B1A1A] group-hover:text-[#8B2A2A] transition-colors duration-300 px-1">
+              <p className="mt-3 text-center text-xs md:text-sm font-semibold text-[#2F5A56] group-hover:text-[#555] transition-colors duration-300 px-1">
                 {category.name}
               </p>
             </div>

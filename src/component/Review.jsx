@@ -53,10 +53,14 @@ function Review() {
 
       <section className="bg-white py-5 px-4 md:py-16 md:px-6 font-['Poppins']">
         <div className="max-w-6xl mx-auto text-center">
-          <h4 className="text-[#8B4513] text-sm md:text-base font-semibold tracking-wider mb-2 uppercase">
+
+          {/* Small Heading */}
+          <h4 className="text-[#2D5653] text-sm md:text-base font-semibold tracking-wider mb-2 uppercase">
             CUSTOMER REVIEWS
           </h4>
-          <h2 className="text-2xl md:text-3xl font-bold text-[#101828] mb-8 md:mb-12">
+
+          {/* Main Heading */}
+          <h2 className="text-2xl md:text-3xl font-bold mb-8 md:mb-12" style={{ color: "#2D5653" }}>
             Home Decor Feedback
           </h2>
 
@@ -64,35 +68,39 @@ function Review() {
             {reviews.map((review, index) => (
               <div 
                 key={index}
-                className="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2 relative overflow-hidden border border-[#8B4513]/10"
+                className="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2 relative overflow-hidden border border-[#2D5653]/20"
               >
-                <div className="text-4xl text-[#8B4513] opacity-20 absolute top-4 right-4">
+                {/* Quote Icon */}
+                <div className="text-4xl text-[#2D5653] opacity-20 absolute top-4 right-4">
                   ❝
                 </div>
                 
+                {/* Avatar + Name */}
                 <div className="flex items-start mb-4">
                   <img 
                     src={review.avatar} 
                     alt={review.name}
-                    className="w-12 h-12 rounded-full border-2 border-[#6C1A1A] mr-3 flex-shrink-0"
+                    className="w-12 h-12 rounded-full border-2 border-[#2D5653] mr-3 flex-shrink-0"
                   />
                   <div className="text-left">
-                    <h3 className="text-base font-semibold text-[#6C1A1A] mb-1">
+                    <h3 className="text-base font-semibold text-[#2D5653] mb-1">
                       {review.name}
                     </h3>
-                    <p className="text-sm text-[#8B4513]">
+                    <p className="text-sm text-[#2D5653] opacity-80">
                       {review.location}
                     </p>
                   </div>
                 </div>
                 
+                {/* Review Text */}
                 <p className="text-sm text-gray-700 leading-relaxed mb-4 line-clamp-3">
                   {review.text}
                 </p>
                 
+                {/* Rating + Date */}
                 <div className="flex justify-between items-center">
                   <StarRating rating={review.rating} />
-                  <div className="text-xs text-white bg-[#6C1A1A] px-3 py-1 rounded-lg">
+                  <div className="text-xs text-white bg-[#2D5653] px-3 py-1 rounded-lg">
                     {review.date}
                   </div>
                 </div>
@@ -130,7 +138,7 @@ function Review() {
           }
           
           .grid::-webkit-scrollbar-thumb {
-            background: #8B4513 !important;
+            background: #2D5653 !important;
             border-radius: 3px !important;
           }
           
@@ -140,7 +148,6 @@ function Review() {
           }
         }
 
-        /* Line clamp for text */
         .line-clamp-3 {
           display: -webkit-box;
           -webkit-line-clamp: 3;

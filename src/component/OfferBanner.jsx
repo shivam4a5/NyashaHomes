@@ -25,13 +25,13 @@ function OfferBanner() {
   ];
 
   return (
-    <div className="w-full py-2 bg-white">
+    <div className="w-full py-2 ">
       <div className="max-w-[1300px] mx-auto px-4 grid grid-cols-1 sm:grid-cols-2 gap-6 md:grid-cols-3 auto-rows-[220px] md:auto-rows-[260px]">
 
         {categories.map((item, i) => (
           <div
             key={i}
-            className={`relative bg-white rounded-xl shadow-md overflow-hidden ${item.size} group`}
+            className={`relative bg-white rounded-xl shadow-lg overflow-hidden ${item.size} group`}
           >
             {/* IMAGE */}
             <img
@@ -46,7 +46,7 @@ function OfferBanner() {
                 {item.title}
               </h3>
 
-              <button className="px-6 py-2 bg-[#7A1F1F] text-white rounded-full text-sm font-semibold hover:bg-[#5e1818] w-fit transition">
+              <button className="px-6 py-2 bg-[#2D5653] text-[#fff] rounded-full text-sm font-semibold hover:bg-gray-100 w-fit transition">
                 SHOP NOW
               </button>
             </div>

@@ -18,23 +18,20 @@ function BrandSection() {
       name: "CasaDecor",
       logo: "https://www.casadecor.co.in/cdn/shop/files/CASA_LOGO_FINAL_1.webp?v=1741598784&width=180"
     },
-     {
+    {
       name: "Pepperfry",
       logo: "https://ii1.pepperfry.com/assets/w38-pf-logo-desktop.svg"
     },
-    
-
-    
   ];
 
   return (
     <div className="w-full bg-white py-8 md:py-12">
       {/* Section Header */}
       <div className="max-w-7xl mx-auto px-4 text-center mb-8">
-        <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-3">
+        <h2 className="text-2xl md:text-3xl font-bold mb-3" style={{ color: "#2D5653" }}>
           Trusted by Top Home Decor Brands
         </h2>
-        <p className="text-gray-600 max-w-2xl mx-auto">
+        <p className="max-w-2xl mx-auto" style={{ color: "#2D5653" }}>
           Partnering with the finest brands to bring quality to your home
         </p>
       </div>
@@ -42,11 +39,12 @@ function BrandSection() {
       {/* Scrolling Brands Container */}
       <div className="relative overflow-hidden">
         {/* Gradient Overlays */}
-        <div className="absolute left-0 top-0 w-20 h-full bg-gradient-to-r from-white to-transparent z-10"></div>
-        <div className="absolute right-0 top-0 w-20 h-full bg-gradient-to-l from-white to-transparent z-10"></div>
+        <div className="absolute left-0 top-0 w-20 h-full bg-gradient-to-r from-[#2D5653]/10 to-transparent z-10"></div>
+        <div className="absolute right-0 top-0 w-20 h-full bg-gradient-to-l from-[#2D5653]/10 to-transparent z-10"></div>
         
         {/* Scrolling Brands */}
         <div className="flex animate-scroll gap-12 md:gap-16 py-4">
+          
           {/* First Set */}
           {brands.map((brand, index) => (
             <div
@@ -62,7 +60,7 @@ function BrandSection() {
             </div>
           ))}
           
-          {/* Duplicate Set for Seamless Loop */}
+          {/* Duplicate Set */}
           {brands.map((brand, index) => (
             <div
               key={`dup-${index}`}

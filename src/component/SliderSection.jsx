@@ -37,7 +37,6 @@ function SliderSection() {
   const [activeIndex, setActiveIndex] = useState(0);
   const [itemsToShow, setItemsToShow] = useState(3);
 
-  // Responsiveness
   useEffect(() => {
     const handleResize = () => {
       if (window.innerWidth < 576) setItemsToShow(1);
@@ -53,16 +52,13 @@ function SliderSection() {
   const prevSlide = () =>
     setActiveIndex((prev) => (prev === 0 ? homeDecorItems.length - 1 : prev - 1));
 
-  // Get items for carousel effect
   const getVisibleItems = () => {
     const visibleItems = [];
     const half = Math.floor(itemsToShow / 2);
-
     for (let i = -half; i <= half; i++) {
       let index = (activeIndex + i + homeDecorItems.length) % homeDecorItems.length;
       visibleItems.push({ ...homeDecorItems[index], position: i });
     }
-
     return visibleItems;
   };
 
@@ -76,58 +72,45 @@ function SliderSection() {
     <section className="py-20" style={{ backgroundColor: '#FEF7D9' }}>
       {/* Header */}
       <div className="max-w-3xl mx-auto mb-12 px-4 text-center">
-        <h2 className="text-4xl font-extrabold mb-4" style={{ color: '#6D1B1B' }}>
+        <h2 className="text-4xl font-extrabold mb-4" style={{ color: '#2F5A56' }}>
           Discover Home Decor Styles
         </h2>
-        <p className="text-gray-600 text-lg">
+        <p className="text-[14px] text-gray-700">
           Explore unique home decor pieces to elevate your living space with elegance and style.
         </p>
       </div>
 
       {/* Carousel */}
       <div className="relative max-w-6xl mx-auto px-4">
+        {/* Arrows */}
         <button
           onClick={prevSlide}
-          className="absolute -left-6 top-1/2 transform -translate-y-1/2 bg-white p-3 rounded-full shadow-lg hover:bg-gray-50 transition z-50"
+          className="absolute left-0 top-1/2 transform -translate-y-1/2 bg-white p-2 md:p-3 rounded-full shadow-lg hover:bg-gray-50 transition z-50"
         >
-          <svg
-            className="w-5 h-5 text-gray-700"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-          >
+          <svg className="w-4 h-4 md:w-5 md:h-5 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
           </svg>
         </button>
 
         <button
           onClick={nextSlide}
-          className="absolute -right-6 top-1/2 transform -translate-y-1/2 bg-white p-3 rounded-full shadow-lg hover:bg-gray-50 transition z-50"
+          className="absolute right-0 top-1/2 transform -translate-y-1/2 bg-white p-2 md:p-3 rounded-full shadow-lg hover:bg-gray-50 transition z-50"
         >
-          <svg
-            className="w-5 h-5 text-gray-700"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-          >
+          <svg className="w-4 h-4 md:w-5 md:h-5 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
           </svg>
         </button>
 
-        <div className="flex justify-center items-center space-x-6 overflow-hidden">
+        <div className="flex justify-center items-center space-x-4 md:space-x-6 overflow-hidden">
           {getVisibleItems().map((item, idx) => (
             <div
               key={idx}
-              className={`flex-shrink-0 w-52 md:w-64 lg:w-72 transition-transform duration-700 ease-in-out ${getTransform(
+              className={`flex-shrink-0 w-48 sm:w-52 md:w-64 lg:w-72 transition-transform duration-700 ease-in-out ${getTransform(
                 item.position
               )}`}
             >
               <div className="relative w-full h-64 md:h-72 lg:h-80 rounded-2xl overflow-hidden shadow-xl border border-gray-200 hover:shadow-2xl transition-all">
-                <img
-                  src={item.image}
-                  alt={item.title}
-                  className="w-full h-full object-cover"
-                />
+                <img src={item.image} alt={item.title} className="w-full h-full object-cover" />
                 <div className="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/60 to-transparent p-4 text-white text-center rounded-b-2xl">
                   <h3 className="font-bold text-lg">{item.title}</h3>
                 </div>
@@ -139,10 +122,10 @@ function SliderSection() {
 
       {/* Description */}
       <div className="max-w-2xl mx-auto mt-12 px-4 text-center">
-        <h3 className="text-2xl font-semibold mb-2" style={{ color: '#6D1B1B' }}>
+        <h3 className="text-2xl font-semibold mb-2" style={{ color: '#2F5A56' }}>
           {homeDecorItems[activeIndex].title}
         </h3>
-        <p className="text-gray-600 text-lg">{homeDecorItems[activeIndex].description}</p>
+        <p className="text-[14px] text-gray-700">{homeDecorItems[activeIndex].description}</p>
       </div>
 
       {/* Dots */}

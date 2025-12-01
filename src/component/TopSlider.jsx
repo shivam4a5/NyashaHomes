@@ -30,7 +30,6 @@ function TopSlider() {
     },
   ];
 
-  
   useEffect(() => {
     const container = scrollRef.current;
     let scrollPos = 0;
@@ -51,25 +50,35 @@ function TopSlider() {
 
   return (
     <div className="w-full py-10">
-     
-
       <div
         ref={scrollRef}
-        className="flex gap-10 overflow-x-scroll scrollbar-hide whitespace-nowrap px-0 md:overflow-x-hidden"
+        className="flex gap-8 overflow-x-scroll scrollbar-hide whitespace-nowrap px-4 md:overflow-x-hidden"
       >
         {[...decorItems, ...decorItems].map((item, index) => (
           <div
             key={index}
             className="flex flex-col justify-center items-center min-w-[140px]"
           >
-            <div className="w-28 h-28 rounded-full overflow-hidden shadow-md border border-gray-200">
-              <img
-                src={item.img}
-                alt={item.name}
-                className="w-full h-full object-cover"
-              />
+            {/* Outer Circle for double border */}
+            <div
+              className="rounded-full p-[4px]" // Outer thin border
+              style={{
+                background: "linear-gradient(135deg, #2F5A56, #A3D2CA)",
+              }}
+            >
+              {/* Inner Circle with shadow */}
+              <div
+                className="w-28 h-28 rounded-full overflow-hidden border-2 border-white shadow-lg"
+              >
+                <img
+                  src={item.img}
+                  alt={item.name}
+                  className="w-full h-full object-cover"
+                />
+              </div>
             </div>
-            <p className="mt-2 text-sm font-medium text-gray-700">
+
+            <p className="mt-2 text-sm font-medium text-gray-700 text-center">
               {item.name}
             </p>
           </div>
